@@ -1,0 +1,89 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+num=[24,28,18,27,28]
+
+num
+[24, 28, 18, 27, 28]
+names=[likki,deepu,jan,yash,ramu]
+Traceback (most recent call last):
+  File "<pyshell#3>", line 1, in <module>
+    names=[likki,deepu,jan,yash,ramu]
+NameError: name 'likki' is not defined
+names=['likki','deepu','jan','yash','ramu']
+names
+['likki', 'deepu', 'jan', 'yash', 'ramu']
+list=[num,names]
+list
+[[24, 28, 18, 27, 28], ['likki', 'deepu', 'jan', 'yash', 'ramu']]
+list=num+names
+list
+[24, 28, 18, 27, 28, 'likki', 'deepu', 'jan', 'yash', 'ramu']
+list[5:]
+['likki', 'deepu', 'jan', 'yash', 'ramu']
+list[1:5]
+[28, 18, 27, 28]
+list.append(ganesh)
+Traceback (most recent call last):
+  File "<pyshell#12>", line 1, in <module>
+    list.append(ganesh)
+NameError: name 'ganesh' is not defined
+list.append('ganesh')
+list
+[24, 28, 18, 27, 28, 'likki', 'deepu', 'jan', 'yash', 'ramu', 'ganesh']
+list.insert([5],15)
+Traceback (most recent call last):
+  File "<pyshell#15>", line 1, in <module>
+    list.insert([5],15)
+TypeError: 'list' object cannot be interpreted as an integer
+list.insert(5,15)
+list
+[24, 28, 18, 27, 28, 15, 'likki', 'deepu', 'jan', 'yash', 'ramu', 'ganesh']
+list.count(28)
+2
+list.remove(28)
+list
+[24, 18, 27, 28, 15, 'likki', 'deepu', 'jan', 'yash', 'ramu', 'ganesh']
+list.pop()
+'ganesh'
+list.pop(3)
+28
+list
+[24, 18, 27, 15, 'likki', 'deepu', 'jan', 'yash', 'ramu']
+>>> list.index(27)
+2
+>>> list.copy()
+[24, 18, 27, 15, 'likki', 'deepu', 'jan', 'yash', 'ramu']
+>>> list1=list.copy()
+>>> list1
+[24, 18, 27, 15, 'likki', 'deepu', 'jan', 'yash', 'ramu']
+>>> list1[1]=15
+>>> list1
+[24, 15, 27, 15, 'likki', 'deepu', 'jan', 'yash', 'ramu']
+>>> list1.extend(11,12,13)
+Traceback (most recent call last):
+  File "<pyshell#30>", line 1, in <module>
+    list1.extend(11,12,13)
+TypeError: list.extend() takes exactly one argument (3 given)
+>>> listt=[11,12]
+>>> listt
+[11, 12]
+>>> list1.extend([13,14,15])
+>>> list1
+[24, 15, 27, 15, 'likki', 'deepu', 'jan', 'yash', 'ramu', 13, 14, 15]
+>>> del list[0,3]
+Traceback (most recent call last):
+  File "<pyshell#35>", line 1, in <module>
+    del list[0,3]
+TypeError: list indices must be integers or slices, not tuple
+>>> del list1[0,3]
+Traceback (most recent call last):
+  File "<pyshell#36>", line 1, in <module>
+    del list1[0,3]
+TypeError: list indices must be integers or slices, not tuple
+>>> del list1[0:3]
+>>> list1
+[15, 'likki', 'deepu', 'jan', 'yash', 'ramu', 13, 14, 15]
+>>> min(listt)
+11
+>>> max(listt)
+12
